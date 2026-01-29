@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on improving my DevOps Engineering skills
+- 🌱 I’m currently learning GitHub starting with basics and working up to administrative courses
+- 👯 I’m looking to collaborate on anything that helps animals and the environment
+
 <!--
 **QuinHagerty/QuinHagerty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
